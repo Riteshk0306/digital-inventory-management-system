@@ -1,0 +1,73 @@
+{
+  "products": [
+    {
+      "id": "1760385448279",
+      "name": "vaibhav",
+      "category": "hhjdghjg",
+      "price": 10,
+      "costPrice": 10,
+      "quantity": 20,
+      "supplier": "vaibhav",
+      "lowStockThreshold": 10,
+      "images": [
+        {
+          "path": "/uploads/1760385448267-738606691-Man.png",
+          "filename": "1760385448267-738606691-Man.png"
+        }
+      ],
+      "createdAt": "2025-10-13T19:57:28.279Z",
+      "updatedAt": "2025-10-13T20:53:18.915Z"
+    },
+    {
+      "id": "1760386292442",
+      "name": "Sandalwood",
+      "category": "sent",
+      "price": 20,
+      "costPrice": 10,
+      "quantity": 45,
+      "supplier": "",
+      "lowStockThreshold": 0,
+      "images": [
+        {
+          "path": "/uploads/1760386292438-568447572-download.jpeg",
+          "filename": "1760386292438-568447572-download.jpeg"
+        }
+      ],
+      "createdAt": "2025-10-13T20:11:32.442Z",
+      "updatedAt": "2025-10-13T20:54:52.606Z"
+    }
+  ],
+  "purchases": [
+    {
+      "id": "1760387319958",
+      "productId": "1760386292442",
+      "quantity": 10,
+      "supplier": "hsdghg",
+      "date": "2025-10-13T20:28:26.360Z"
+    }
+  ],
+  "sales": [
+    {
+      "id": "1760385543518",
+      "productId": "1760385448279",
+      "quantitySold": 1,
+      "date": "2025-10-13T19:58:36.027Z"
+    },
+    {
+      "id": "1760388824235",
+      "productId": "1760386292442",
+      "quantitySold": 1,
+      "date": "2025-10-13T20:53:38.971Z"
+    },
+    {
+      "id": "1760388892606",
+      "productId": "1760386292442",
+      "quantitySold": 20,
+      "date": "2025-10-13T20:54:38.931Z"
+    }
+  ],
+  "settings": {
+    "businessStartDate": null
+  },
+  "revenueSnapshots": []
+}

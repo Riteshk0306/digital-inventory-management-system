@@ -1,0 +1,27 @@
+{
+  "products": [
+    {
+      "id": "1760384830180",
+      "name": "Flower",
+      "category": "Incence",
+      "price": 60,
+      "costPrice": 30,
+      "quantity": 20,
+      "supplier": "hsdghg",
+      "lowStockThreshold": 0,
+      "images": [
+        {
+          "path": "/uploads/1760384830172-417902785-Pune_ganpati_festival.jpeg"
+        }
+      ],
+      "createdAt": "2025-10-13T19:47:10.180Z",
+      "updatedAt": "2025-10-13T19:47:48.261Z"
+    }
+  ],
+  "purchases": [],
+  "sales": [],
+  "settings": {
+    "businessStartDate": null
+  },
+  "revenueSnapshots": []
+}

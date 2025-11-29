@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-geist-sans: "__GeistSans_27c74e", "__GeistSans_Fallback_27c74e", sans-serif;
+    --font-geist-mono: "__GeistMono_5ea75b", "__GeistMono_Fallback_5ea75b", monospace;
+
+    --background: 60 56% 91%; /* Light Beige */
+    --foreground: 30 25% 25%; /* Dark Brown */
+
+    --card: 60 56% 91%; /* Light Beige */
+    --card-foreground: 30 25% 25%; /* Dark Brown */
+
+    --popover: 60 56% 91%; /* Light Beige */
+    --popover-foreground: 30 25% 25%; /* Dark Brown */
+
+    --primary: 51 100% 50%; /* Gold */
+    --primary-foreground: 30 25% 20%; /* Darker Brown */
+
+    --secondary: 125 50% 94%; /* Soft Green */
+    --secondary-foreground: 30 25% 25%; /* Dark Brown */
+
+    --muted: 125 50% 94%; /* Soft Green */
+    --muted-foreground: 60 10% 50%; /* Greyish Beige */
+
+    --accent: 51 100% 50%; /* Gold */
+    --accent-foreground: 30 25% 20%; /* Darker Brown */
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 60 20% 85%; /* Greyish Beige */
+    --input: 60 20% 85%; /* Greyish Beige */
+    --ring: 51 100% 50%; /* Gold */
+
+    --chart-1: 51 100% 50%; /* Gold */
+    --chart-2: 125 50% 60%; /* Brighter Green */
+    --chart-3: 30 30% 40%; /* Mid Brown */
+    --chart-4: 60 40% 70%; /* Lighter Beige */
+    --chart-5: 0 0% 60%; /* Grey */
+
+    --radius: 0.5rem;
+
+    /* Sidebar specific colors */
+    --sidebar-background: 60 56% 91%; /* Light Beige */
+    --sidebar-foreground: 30 25% 25%; /* Dark Brown */
+    --sidebar-primary: 51 100% 50%; /* Gold */
+    --sidebar-primary-foreground: 30 25% 20%; /* Darker Brown */
+    --sidebar-accent: 125 50% 90%; /* Slightly darker Soft Green */
+    --sidebar-accent-foreground: 30 25% 25%; /* Dark Brown */
+    --sidebar-border: 60 20% 85%; /* Greyish Beige */
+    --sidebar-ring: 51 100% 50%; /* Gold */
+  }
+
+  .dark {
+    /* Keeping dark theme consistent for now, can be adjusted later if needed */
+    --background: 0 0% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 51 100% 50%; /* Gold */
+    --primary-foreground: 30 25% 20%; /* Darker Brown */
+    --secondary: 125 50% 15%; /* Dark Green */
+    --secondary-foreground: 0 0% 98%;
+    --muted: 125 50% 15%; /* Dark Green */
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 51 100% 50%; /* Gold */
+    --accent-foreground: 30 25% 20%; /* Darker Brown */
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 60 20% 20%; /* Dark Beige */
+    --input: 60 20% 20%; /* Dark Beige */
+    --ring: 51 100% 50%; /* Gold */
+
+    --chart-1: 51 100% 50%; /* Gold */
+    --chart-2: 125 50% 40%; /* Mid Green */
+    --chart-3: 30 30% 70%; /* Lighter Brown */
+    --chart-4: 60 40% 30%; /* Darker Beige */
+    --chart-5: 0 0% 40%; /* Dark Grey */
+
+    /* Dark Sidebar */
+    --sidebar-background: 0 0% 10%; /* Dark Gray */
+    --sidebar-foreground: 0 0% 95%; /* Light Gray */
+    --sidebar-primary: 51 100% 50%; /* Gold */
+    --sidebar-primary-foreground: 30 25% 20%; /* Darker Brown */
+    --sidebar-accent: 125 50% 20%; /* Darker Green */
+    --sidebar-accent-foreground: 0 0% 95%; /* Light Gray */
+    --sidebar-border: 60 20% 20%; /* Dark Beige */
+    --sidebar-ring: 51 100% 50%; /* Gold */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-geist-sans), sans-serif; /* Use Geist Sans as primary font */
+  }
+}
+
